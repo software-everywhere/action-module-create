@@ -27,7 +27,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^1.6.0",
-    "@actions/github": "^5.0.0",
+    "@actions/github": "^6.0.1",
     "@cloudnativetoolkit/git-client": "^1.4.31",
     "@octokit/action": "^3.18.0",
     "fs-extra": "^10.0.0",
